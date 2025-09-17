@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "garius-caepi-loader": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "C:\\Users\\george-souza\\OneDrive\\Garius Tech\\Projetos\\TCM\\Apps\\garius-caepi-loader\\docker\\secrets\\garius-caepi-a9744914282c.json"
+      }
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
